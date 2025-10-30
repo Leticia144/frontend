@@ -1,0 +1,230 @@
+.header {
+  background: #fff;
+  border-bottom: 1px solid #ddd;
+  height: 90px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 150px;
+  gap: 20px;
+}
+
+/* Logo estilo OLX */
+.logo a {
+  display: flex;
+  align-items: center;
+  font-size: 28px;
+  font-weight: bold;
+  text-decoration: none;
+  gap: 2px;
+}
+
+.logo1 {
+  color: #6e0ad6;
+  font-size: 32px;
+}
+
+.logo2 {
+  color: #00a859;
+  font-size: 32px;
+  margin-bottom: 8px;
+}
+
+.logo3 {
+  color: #ff7b00;
+  font-size: 32px;
+}
+
+/* Barra de busca */
+.searchBar {
+  display: flex;
+  align-items: center;
+  flex: 1;
+  max-width: 500px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  overflow: hidden;
+  background: #fff;
+}
+
+.searchBar input {
+  flex: 1;
+  border: none;
+  padding: 10px;
+  outline: none;
+  font-size: 14px;
+}
+
+.location {
+  border-left: 1px solid #ddd;
+  padding: 0 10px;
+  font-size: 14px;
+  color: #333;
+  display: flex;
+  align-items: center;
+}
+
+.searchBtn {
+  border: none;
+  background: #fff;
+  cursor: pointer;
+  padding: 0 10px;
+  font-size: 16px;
+}
+
+.navbar ul {
+  display: flex;
+  align-items: center;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  gap: 1rem;
+}
+
+.anuncio {
+  font-weight: 500;
+  font-size: 15px;
+  text-decoration: none;
+}
+
+.anuncio:hover {
+  color: #6e0ad6;
+}
+
+
+
+
+.logoutBtn {
+  border: 1px solid #ccc;
+  background: #fff;
+  color: #333;
+  font-size: 14px;
+  font-weight: 500;
+  padding: 6px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+
+.logout:hover {
+  border-color: #ff7b00;
+  color: #ff7b00;
+}
+
+.profileImg {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  margin-left: 10px;
+  object-fit: cover;
+  border: 2px solid #ff9900;
+  cursor: pointer;
+}
+
+
+
+
+.profileContainer {
+
+
+
+
+
+
+}
+
+.profileBtn {
+
+display: flex;
+gap: 8px;
+background-color: #fff;
+border
+
+
+}
+
+.profileBtn:hover{
+
+}
+
+.arrow {
+  font-size: ;
+  margin-left: 4px;
+}
+
+.dropdown {
+  position: absolute;
+  top: 45px;
+  right: 0;
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: ;
+
+
+
+
+}
+
+.dropdown button {
+  width: 100%;
+  background: none;
+  border: none;
+  padding: 8px 16px;
+  text-align: left;
+  cursor: pointer;
+  font-size: 14px;
+  color: #333;
+  transition: background 0.2s ease;
+}
+
+
+.dropdown button:hover {
+  background: #f7f7f7;
+  color: #6e0ad6;
+}
+
+
+
+
+
+
+
+
+
+.loginBtn,
+.anunciarBtn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 15px 35px;
+  border-radius: 30px;
+  font-size: 1rem;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+  white-space: nowrap;
+}
+
+.loginBtn {
+  background-color: #fff;
+  border: 1px solid #ddd;
+  color: #333;
+}
+
+.loginBtn:hover {
+  background-color: #f7f7f7;
+  border-color: #6e0ad6;
+}
+
+.anunciarBtn {
+  background-color: #ff8100;
+  border: none;
+  color: #fff;
+  gap: 8px;
+}
+
+.anunciarBtn:hover {
+  background-color: #e57706;
+}
